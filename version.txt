@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2.6",
-  "downloadUrl": "https://github.com/Kiems57garage/Honda-flash-tools/releases/download/1.0.2.6/TAWON.BALAP.PRO.KLINE.LOCK.exe",
+  "version": "1.0.2.7",
+  "downloadUrl": "https://github.com/Kiems57garage/Honda-flash-tools/releases/download/1.0.2.7/TAWON.BALAP.PRO.KLINE.LOCK.exe",
   "sha256": "",
   "sizeBytes": 0,
-  "notes": "v1.0.2.6 - 17/12/2026\n\nFitur Baru:\n- Menambahkan fitur Read Rom Kline Shindengen\n- Menambahkan DynoTest Virtual\nPerbaikan:\n- Memperbaiki Layout LiveData CoppitFitur\n- Memperbaiki bug saat menyimpan BIN\n- Optimasi performa aplikasi\n- Optimasi dan Perbaikan Gauge\n- Penambahan History Data Tracking\n- Map editor Full fitur Tracking\n- Tampilan SplashScreen Baru\n- Optimalkan Lisence Registrasi\n- Update database CBR250\n- Fitur Calculator boreup Telemitry\n- Perbaikan Layout Dashboard New Renddering"
+  "notes": "v1.0.2.7 - 21/12/2026\n\nFitur Baru:\n- Menambahkan fitur Read Rom Kline Shindengen\n- Menambahkan DynoTest Virtual\nPerbaikan:\n- Memperbaiki Layout LiveData CoppitFitur\n- Memperbaiki bug saat menyimpan BIN\n- Optimasi performa aplikasi\n- Optimasi dan Perbaikan Gauge\n- Penambahan History Data Tracking\n- Map editor Full fitur Tracking\n- Tampilan SplashScreen Baru\n- Optimalkan Lisence Registrasi\n- Mempercepat Read Shindengen\n- Flash Layout CircullarProgress\n- Read Keihin Masih Prosess Perbaikan"
 }
